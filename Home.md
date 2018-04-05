@@ -1,3 +1,5 @@
+> Nos hemos movido aquí! ^^
+
 # Introducción
 Bienvenidos a la guía-gdps, con ayuda de [GDPS-Updates](https://github.com/xxfireblastxx/gdps-updates).
 
