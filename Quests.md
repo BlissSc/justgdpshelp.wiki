@@ -14,7 +14,7 @@ Un tutorial sencillo de como crear quests.
 
 ![](https://i.imgur.com/8sZPb2R.png)
 
-`ACERCA DEL TYPE: 1 = coins, 2 = orbs, 3 = diamonds`
+`ACERCA DEL TYPE: 1 = ORBES, 2 = USERCOINS, 3 = ESTRELLAS`
 
 > Y luego hacemos lo mismo.
 
